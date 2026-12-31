@@ -58,6 +58,13 @@ An earlier version of 4707 bytes also had killer moves, reverse futility pruning
 It was some 230 Elo stronger (in 120 fast games), so those are good candidates, though we didn't measure which of them matters most.
 Beyond that, the executable could unpack itself: compressed code leaves room for much more engine, if the unpacker is small.
 
+## Other engines in a QR code
+
+- [T1N1](https://github.com/cosmiolotl/t1n1), by cosmiolotl: a strong engine of 2952 bytes, and the inspiration for this one.
+- [checkmatrix](https://github.com/DanielWhite94/checkmatrix): pawnprint's strong sibling. Only the executable is published.
+
+If you make one too, we'd love to hear about it.
+
 ## Licence
 
 MIT, see `LICENSE`. Use it for whatever you like.
