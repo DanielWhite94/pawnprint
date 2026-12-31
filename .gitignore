@@ -1,0 +1,4 @@
+*.elf
+pawnprint-debug
+__pycache__/
+.venv/
