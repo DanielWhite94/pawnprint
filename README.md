@@ -62,6 +62,7 @@ Beyond that, the executable could unpack itself: compressed code leaves room for
 
 - [T1N1](https://github.com/cosmiolotl/t1n1), by cosmiolotl: a strong engine of 2952 bytes, and the inspiration for this one.
 - [checkmatrix](https://github.com/DanielWhite94/checkmatrix): pawnprint's strong sibling. Only the executable is published.
+- [iota](https://github.com/DanielWhite94/iota): the smallest of the family, and terrible at chess. It knows all the rules, and then plays the first legal move that it finds.
 
 If you make one too, we'd love to hear about it.
 
